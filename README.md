@@ -8,13 +8,13 @@ Lightweight, fast, and works on Windows, Linux, and macOS.
 ## 📊 Project Stats
 - GitHub last commit: ![GitHub last commit](https://img.shields.io/github/last-commit/Rakhatolla/rakhat_calculator)
 - Code size: ![GitHub code size](https://img.shields.io/github/languages/code-size/Rakhatolla/rakhat_calculator)
-- All releases: ![GitHub all releases](https://img.shields.io/github/downloads/Rakhatolla/rakhat_calculator/releases)
+- All releases: ![GitHub all releases](https://img.shields.io/github/Rakhatolla/rakhat_calculator/tree/main/releases)
 
 ---
 
 ## 📥 Download
 
-➡️ Latest Release: https://github.com/Rakhatolla/rakhat_calculator/releases
+➡️ Latest Release: https://github.com/Rakhatolla/rakhat_calculator/tree/main/releases
 
 - Windows  
 
